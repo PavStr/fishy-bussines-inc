@@ -27,6 +27,7 @@ This repository is designed around a few practical constraints:
 - `site-config.js` holds public-facing copy, links, and event feed settings
 - `assets/docs/` stores public downloadable documents
 - `assets/logo/` contains source and web-ready logo assets
+- `melding.html` and `melding.js` turn the event feed into a member message (see below)
 - `CNAME` is used when the site is served on a custom domain
 
 ## How It Works
@@ -73,6 +74,10 @@ Only rows that meet all of the following conditions are rendered:
 - `date` is today or later in `Europe/Oslo`
 
 If one or more upcoming rows also have `featured=yes`, the first upcoming featured row is shown in a banner above the `Formål` section. The row `link` is used as the banner target, which makes it suitable for Facebook event URLs.
+
+## Member Messages
+
+`melding.html` is a phone page for board members. It reads the event feed, drafts a message from the selected events and opens it in the phone's own messaging app. It sends nothing itself and holds no phone numbers. Recipients are chosen on the phone. The page is public but not linked from the front page. Its row filtering must match `app.js`.
 
 ## Local Development
 

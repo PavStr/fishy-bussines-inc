@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <meta name="apple-mobile-web-app-title" content="Sardinmelding">
+    <title>Sardinmelding</title>
+    <link rel="apple-touch-icon" href="assets/logo/web/icon-180.png">
+    <link rel="icon" href="assets/logo/web/icon-180.png">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      h1 { font-size: 2rem; }
+      section { margin-top: 1.8rem; }
+      .choice { display: flex; gap: 0.75rem; padding: 0.7rem 0; border-top: 1px solid var(--line); }
+      .choice input { flex: none; width: 1.4rem; height: 1.4rem; margin: 0.15rem 0 0; accent-color: var(--accent); }
+      .choice small { display: block; color: var(--muted); line-height: 1.4; }
+      .choice .missing { color: #9a3412; }
+      textarea { width: 100%; min-height: 17rem; padding: 0.8rem; border: 1px solid #8a8a8a; border-radius: 0.6rem; font: inherit; line-height: 1.45; }
+      .actions { display: grid; gap: 0.6rem; margin-top: 0.8rem; }
+      button { min-height: 3rem; border: 1px solid var(--accent); border-radius: 0.6rem; background: #fff; color: var(--accent); font: inherit; font-weight: 650; }
+      button.primary { background: var(--accent); color: #fff; }
+      button:disabled { opacity: 0.45; }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <h1>Sardinmelding</h1>
+      <p class="muted">Velg arrangementer, les gjennom teksten og velg mottakere i meldingsappen. Ingenting sendes herfra.</p>
+
+      <section aria-labelledby="choose-title">
+        <h2 id="choose-title">Arrangementer</h2>
+        <p id="status" class="muted" role="status">Henter arrangementer ...</p>
+        <div id="events"></div>
+        <label class="choice"><input id="details" type="checkbox" checked><span>Ta med beskrivelser</span></label>
+      </section>
+
+      <section aria-labelledby="text-title">
+        <h2 id="text-title">Melding</h2>
+        <textarea id="message" aria-labelledby="text-title"></textarea>
+        <p id="count" class="muted"></p>
+        <div class="actions">
+          <button id="sms" class="primary" type="button">Åpne som SMS</button>
+          <button id="share" type="button" hidden>Del i en annen app</button>
+          <button id="copy" type="button">Kopier teksten</button>
+        </div>
+        <p id="feedback" class="muted" role="status"></p>
+        <p class="muted">En gruppemelding kan vise alle mottakernes numre til hverandre. Send enkeltvis hvis numrene ikke skal deles.</p>
+      </section>
+    </main>
+    <script src="site-config.js"></script>
+    <script src="melding.js"></script>
+  </body>
+</html>
