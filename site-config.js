@@ -26,9 +26,8 @@ window.SITE_CONFIG = Object.freeze({
         href: "https://docs.google.com/forms/d/e/1FAIpQLScV_EBb4yrTWKA-y1Agejogu7QV1D4IYwvVlRHFmlFYwdU9_g/viewform"
       },
       {
-        // Confirm the Vipps number with the treasurer, then replace the last sentence.
         label: "2. Betal kontingenten",
-        description: "150 kr for 2026/27. Betalingsinformasjon kommer her."
+        description: "150 kr for 2026/27. Betal med Vipps til #38780."
       },
       {
         label: "3. Bli med i Facebook-gruppen",
