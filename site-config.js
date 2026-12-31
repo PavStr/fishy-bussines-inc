@@ -16,12 +16,28 @@ window.SITE_CONFIG = Object.freeze({
       href: "assets/docs/vedtekter-mo-i-rana-sardinerklubb.pdf"
     }
   },
+  membership: {
+    intro: "Opptak i klubben skjer i tre ordnede trinn.",
+    steps: [
+      {
+        label: "1. Fyll ut innmeldingsskjemaet",
+        description: "Innmeldingen går til styret.",
+        linkText: "Åpne skjemaet",
+        href: "https://docs.google.com/forms/d/e/1FAIpQLScV_EBb4yrTWKA-y1Agejogu7QV1D4IYwvVlRHFmlFYwdU9_g/viewform"
+      },
+      {
+        label: "2. Betal kontingenten",
+        description: "150 kr for 2026/27. Betal med Vipps til #38780."
+      },
+      {
+        label: "3. Bli med i Facebook-gruppen",
+        description: "Der kunngjøres arrangementene. Styret tar kontakt og ønsker deg velkommen.",
+        linkText: "Åpne gruppen",
+        href: "https://www.facebook.com/groups/sardinerklubben"
+      }
+    ]
+  },
   officialLinks: [
-    {
-      label: "Påmelding",
-      description: "Skjema for deltakelse og interesse",
-      href: "https://docs.google.com/forms/d/e/1FAIpQLScV_EBb4yrTWKA-y1Agejogu7QV1D4IYwvVlRHFmlFYwdU9_g/viewform"
-    },
     {
       label: "Facebook",
       description: "Kunngjøringer og bevegelser i stimen",

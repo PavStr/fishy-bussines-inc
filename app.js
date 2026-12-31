@@ -34,6 +34,18 @@
       statutesContainer.hidden = true;
     }
 
+    const membership = siteConfig.membership || {};
+    setText("membership-intro", membership.intro);
+    renderInfoList(
+      document.getElementById("membership-section"),
+      document.getElementById("membership-list"),
+      (membership.steps || []).map((step) => ({
+        label: step.label,
+        description: step.description,
+        node: step.href ? buildLink(step.linkText, step.href, step.linkText) : null
+      }))
+    );
+
     renderInfoList(
       document.getElementById("links-section"),
       document.getElementById("links-list"),
